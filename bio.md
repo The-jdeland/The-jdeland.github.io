@@ -22,7 +22,7 @@ for it which made my GPA very good lol). I am married to my wonderful wife, Ally
 
 There are very few photos in existence from recent years with just me in it.
 
-A fun fact about me, I served a two-year mission for my Church on the Caribbean coast of Colombia, where I became fuent in spanish. I am a proud member of the Church of Jesus Christ of Latter-Day saints.
+A fun fact about me, I served a two-year mission for my Church on the Caribbean coast of Colombia, where I became fluent in spanish. I am a proud member of the Church of Jesus Christ of Latter-Day saints.
 
 ## Things I enjoy
 
