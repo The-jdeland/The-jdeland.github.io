@@ -46,12 +46,14 @@
   kind: book
   area: academic
   status: reading
+  image: /assets/turbulentflows.jpg
 
 - title: "Atmospheric and Oceanic Fluid Dynamics"
   authors: Geoffrey K. Vallis
   kind: book
   area: academic
   status: up-next
+  image: /assets/AOFD.jpg
 
 
 - title: "Jade City"
@@ -60,9 +62,11 @@
   area: non-academic
   status: reading
   note: "A cool book about turf wars with superpowered gangsters. "
+  image: /assets/JadeCity.jpg
 
 - title: Lightbringer
   authors: Pierce Brown
   area: non-academic
   status: finished
   note: "Book 6 of the Red Rising series. Highly recommend. Book was an easy 10/10."
+  image: /assets/Lightbringer.jpg
