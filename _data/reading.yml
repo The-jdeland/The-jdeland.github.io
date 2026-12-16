@@ -17,34 +17,52 @@
 #  The entries below are EXAMPLES to show the format: replace them with yours.
 # ------------------------------------------------------------------
 
-- title: "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations"
-  authors: M. Raissi, P. Perdikaris, G. E. Karniadakis
-  year: 2019
+- title: "Two-Stage Physics-Informed Neural Network for 4-D Wind Field Reconstruction From Single-Doppler Phased-Array Radar Observations"
+  authors: Y. Wu, Y. Peng, R. Liang, L. Huang, Y. Zhang, J. Sun, PW. Chan, H. Li, C. Shen, J. Li
+  year: 2026
   kind: paper
   area: academic
   status: reading
-  link: https://doi.org/10.1016/j.jcp.2018.10.045
-  note: The original PINN paper. Background for my DMD–PINN forecasting work.
+  link: https://ieeexplore.ieee.org/abstract/document/11636228/authors
 
-- title: Dynamic mode decomposition of numerical and experimental data
-  authors: P. J. Schmid
-  year: 2010
+- title: "Application of Short-Range LIDAR in Early Alerting for Low-Level Windshear and Turbulence at Hong Kong International Airport"
+  authors: K.K. Hon, P.W. Chan, W. Tang
+  year: 2014
   kind: paper
   area: academic
-  status: finished
-  link: https://doi.org/10.1017/S0022112010001217
+  status: reading
+  link: https://onlinelibrary.wiley.com/doi/10.1155/2014/162748
 
-- title: "[A non-academic book you're reading]"
-  authors: "[Author]"
+- title: "Physics-informed dynamic mode decomposition"
+  authors: P. Baddoo, B. Herrmann, B. McKeon, J. Kutz, S. Brunton
+  year: 2023
+  kind: paper
+  area: academic
+  status: reading
+  link: https://royalsocietypublishing.org/rspa/article/479/2271/20220576/54534/Physics-informed-dynamic-mode-decompositionPhysics
+
+- title: "Turbulent Flows"
+  authors: Stephen B. Pope
+  kind: book
+  area: academic
+  status: reading
+
+- title: "Atmospheric and Oceanic Fluid Dynamics"
+  authors: Geoffrey K. Vallis
+  kind: book
+  area: academic
+  status: up-next
+
+
+- title: "Jade City"
+  authors: "Fonda Lee"
   kind: book
   area: non-academic
   status: reading
-  note: "[A line about why you picked it up.]"
+  note: "A cool book about turf wars with superpowered gangsters. "
 
-- title: Fourier Neural Operator for Parametric Partial Differential Equations
-  authors: Z. Li, N. Kovachki, K. Azizzadenesheli, et al.
-  year: 2021
-  kind: paper
-  area: academic
+- title: Lightbringer
+  authors: Pierce Brown
+  area: non-academic
   status: finished
-  link: https://arxiv.org/abs/2010.08895
+  note: "Book 6 of the Red Rising series. Highly recommend. Book was an easy 10/10."
