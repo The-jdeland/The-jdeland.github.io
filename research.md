@@ -5,24 +5,24 @@ subtitle: Numerical analysis, machine learning, nonlinear dynamical systems, and
 permalink: /research/
 ---
 
-Many physical systems, from the atmosphere to fluid flowing past an obstacle, are chaotic:
+Many physical systems, such as the atmosphere, are chaotic:
 small differences in the starting state grow quickly, and the governing equations are often
 unknown or too expensive to solve at the scale we need. My work asks how far data-driven
 models can go in forecasting these systems, and what we gain by building physics into
 those models.
 
-## Current project
+## Current Thesis Work
 
 <div class="project" markdown="1">
 
-### Forecasting chaotic flows with DMD and physics-informed neural networks
+### DMD-PINN Nowcasts for Hong Kong International Airport
 <p class="meta">Advisor: Dr. Wenbo Tang · Arizona State University · May 2025 – present</p>
 
-Neural networks can learn the behavior of a nonlinear dynamical system without knowing the
-equations behind it. I'm pairing **Dynamic Mode Decomposition (DMD)** with a
+Neural networks can learn the behavior of a nonlinear dynamical system without knowing the systems underlying
+equations. This makes them a very useful numerical technique. I'm pairing **Dynamic Mode Decomposition (DMD)** with a
 **physics-informed neural network (PINN)** to forecast chaotic flows accurately from local
-data. The current application is in-situ **LiDAR wind data from Hong Kong International
-Airport**, provided by the Hong Kong Observatory, where short-range forecasts of turbulent
+data. The current application is in-situ LiDAR wind data from Hong Kong International
+Airport, provided by the Hong Kong Observatory, where short-range forecasts of turbulent
 airflow matter for aviation safety.
 
 </div>
@@ -71,16 +71,6 @@ Used SPEEDY, an intermediate-complexity atmospheric general circulation model wr
 Fortran, to run aquaplanet simulations in parallel with MPI. I benchmarked timing and efficiency
 across node configurations and showed how small temperature perturbations grow chaotically
 through the levels of the troposphere.
-
-</div>
-
-<div class="project" markdown="1">
-
-### Elliptic functions and nonlinear differential equations
-<p class="meta">MAT 542 with Dr. Florian Sprung · April 2026</p>
-
-Weierstrass $\wp$ and Jacobi elliptic functions (sn, cn, dn), and how they solve the nonlinear
-pendulum and the Korteweg–de Vries equation.
 
 </div>
 
