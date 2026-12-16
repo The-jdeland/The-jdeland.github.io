@@ -75,8 +75,8 @@ code { font-size: .9em; background: var(--accent-soft); padding: .1em .3em; bord
 
 /* ---------- Homepage intro ---------- */
 .intro { display: flex; gap: 2rem; align-items: flex-start; }
-.intro-photo { flex: 0 0 160px; }
-.intro-photo img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; }
+.intro-photo { flex: 0 0 200px; }
+.intro-photo img { width: 200px; height: auto; border-radius: 8px; }
 .intro-text h1 { font-size: 2.4rem; margin: 0 0 .25rem; letter-spacing: -.015em; }
 .intro-text .lede { font-size: 1.2rem; color: var(--muted); margin-bottom: 1.25rem; }
 @media (max-width: 600px) {
