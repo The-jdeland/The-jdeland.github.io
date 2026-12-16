@@ -12,11 +12,11 @@ photo: "/assets/self_portrait.jpeg"
   {% endif %}
   <div class="intro-text">
     <h1>Joshua DeLand</h1>
-    <p class="lede">MA student in Mathematics at Arizona State University</p>
     <p>
-      I study how numerical methods and machine learning can forecast chaotic, nonlinear
-      systems, especially real atmospheric flows. For my masters thesis, I am working with Dr. Wenbo Tang to combine Dynamic Mode
-      Decomposition with physics-informed neural networks to predict turbulent winds via in-situ 
+      Hey there! Welcome to my website, I appreciate you stopping by :)
+      My name is Josh; I am a master's student at Arizona State getting my MA in mathematics. I research how numerical methods and machine learning can forecast chaotic, nonlinear
+      systems, especially atmospheric flows. For my master's thesis, I am working with Dr. Wenbo Tang to combine Dynamic Mode
+      Decomposition (DMD) with physics-informed neural networks (PINNs) to predict turbulent winds via in-situ 
       LiDAR measurements from Hong Kong International Airport.
     </p>
     <div class="button-row">
@@ -29,9 +29,7 @@ photo: "/assets/self_portrait.jpeg"
 
 ## About me
 
-I graduated with my BS in Mathematics and a BA in Religious Studies from ASU in May 2026, graduating
-summa cum laude. After graduating I decided to stay at ASU for my
-master's. My mathematical interests are **numerical analysis, machine learning, nonlinear dynamical
+I graduated summa cum laude with my BS in Mathematics and a BA in Religious Studies from ASU in May 2026. After graduating I decided to stick around at ASU to do an accelerated master's degree (expected May 2027). My mathematical interests are **numerical analysis, machine learning, nonlinear dynamical
 systems, and atmospheric flows**.
 
 Outside of research, I'm a member of
@@ -40,12 +38,12 @@ Scholars Program.
 
 ## About this site
 
-Here you can find some of my previous work as well as what I'm currently learning about and rsearching.
+Here you can find some of my previous work as well as what's keeping me busy.
 
 <div class="tiles">
-  <a class="tile" href="{{ '/research/' | relative_url }}"><strong>Research →</strong><span>Neural Here is where you can find my current and past research. Whether it is my current work on DMD and PINN's or my past work on RNN's and FNO's.</span></a>
-  <a class="tile" href="{{ '/bio/' | relative_url }}"><strong>Bio →</strong><span>A bit about my personal life and interests outside of academic.</span></a>
-  <a class="tile" href="{{ '/Bookshelf/' | relative_url }}"><strong>Reading →</strong><span>Books and papers I'm reading now, academic and otherwise.</span></a>
+  <a class="tile" href="{{ '/research/' | relative_url }}"><strong>Research →</strong><span>Here is where you can find my current and past research. From my current work on DMD and PINN's to my past work on RNN's and FNO's.</span></a>
+  <a class="tile" href="{{ '/bio/' | relative_url }}"><strong>Bio →</strong><span>A bit about my personal life and interests outside of academics. </span></a>
+  <a class="tile" href="{{ '/Bookshelf/' | relative_url }}"><strong>Reading →</strong><span>Books and papers I'm currently reading, both academic and not academic. </span></a>
 </div>
 
 ## Recent news
