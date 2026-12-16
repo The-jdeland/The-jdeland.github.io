@@ -26,8 +26,8 @@ nav:
     url: /research/
   - title: Bio
     url: /bio/
-  - title: Reading
-    url: /reading/
+  - title: Bookshelf
+    url: /bookshelf/
 
 markdown: kramdown
 exclude:
