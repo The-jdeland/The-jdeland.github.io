@@ -15,12 +15,12 @@ photo: ""
     <p class="lede">MA student in Mathematics at Arizona State University</p>
     <p>
       I study how numerical methods and machine learning can forecast chaotic, nonlinear
-      systems, especially real atmospheric flows. With Dr. Wenbo Tang, I'm combining Dynamic Mode
-      Decomposition with physics-informed neural networks to predict turbulent winds from
-      LiDAR measurements at Hong Kong International Airport.
+      systems, especially real atmospheric flows. For my masters thesis, I am working with Dr. Wenbo Tang to combine Dynamic Mode
+      Decomposition with physics-informed neural networks to predict turbulent winds via in-situ 
+      LiDAR measurements from Hong Kong International Airport.
     </p>
     <div class="button-row">
-      {% if site.email != "" %}<a class="button" href="mailto:{{ site.email }}">Email me</a>{% endif %}
+      {% if site.email != "" %}<a class="button" href="mailto:{{ delandofjosh@gmail.com }}">Email me</a>{% endif %}
       {% if site.cv_file != "" %}<a class="button" href="{{ site.cv_file | relative_url }}">Download CV</a>{% endif %}
       {% if site.github != "" %}<a class="button" href="https://github.com/{{ site.github }}">GitHub</a>{% endif %}
     </div>
@@ -29,29 +29,29 @@ photo: ""
 
 ## About me
 
-I earned a BS in Mathematics and a BA in Religious Studies from ASU in May 2026, graduating
-summa cum laude and a member of Phi Beta Kappa and Theta Alpha Kappa. I stayed at ASU for my
-master's, where my interests are **numerical analysis, machine learning, nonlinear dynamical
+I graduated with my BS in Mathematics and a BA in Religious Studies from ASU in May 2026, graduating
+summa cum laude. After graduating I decided to stay at ASU for my
+master's. My mathematical interests are **numerical analysis, machine learning, nonlinear dynamical
 systems, and atmospheric flows**.
 
-Outside of research, I've been a lead tutor for ASU's Academic Support Network, I'm a member of
-the ASU SIAM student chapter, and I mentor undergraduates through the VECTOR Math-Science
+Outside of research, I'm a member of
+the ASU SIAM student chapter and I mentor undergraduates through the VECTOR Math-Science
 Scholars Program.
 
 ## About this site
 
-This is where I keep track of what I'm working on and thinking about.
+Here you can find some of my previous work as well as what I'm currently learning about and rsearching.
 
 <div class="tiles">
-  <a class="tile" href="{{ '/research/' | relative_url }}"><strong>Research →</strong><span>Neural networks and operators for forecasting chaotic flows.</span></a>
-  <a class="tile" href="{{ '/bio/' | relative_url }}"><strong>Bio →</strong><span>A bit about my life outside the math department.</span></a>
-  <a class="tile" href="{{ '/reading/' | relative_url }}"><strong>Reading →</strong><span>Books and papers I'm reading now, academic and otherwise.</span></a>
+  <a class="tile" href="{{ '/research/' | relative_url }}"><strong>Research →</strong><span>Neural Here is where you can find my current and past research. Whether it is my current work on DMD and PINN's or my past work on RNN's and FNO's.</span></a>
+  <a class="tile" href="{{ '/bio/' | relative_url }}"><strong>Bio →</strong><span>A bit about my personal life and interests outside of academic.</span></a>
+  <a class="tile" href="{{ '/Bookshelf/' | relative_url }}"><strong>Reading →</strong><span>Books and papers I'm reading now, academic and otherwise.</span></a>
 </div>
 
 ## Recent news
 
 <!-- Add new items at the TOP of this list. -->
-- **Nov 2026:** Presented work on Fourier Neural Operators for fluid flows at GSSWAM, University of New Mexico.
+- **Nov 2026:** I presented work with fellow graduate student Brandon Wang on Fourier Neural Operators for fluid flows at GSSWAM, University of New Mexico.
 - **Aug 2026:** Started my MA in Mathematics at Arizona State University.
 - **May 2026:** Graduated summa cum laude with a BS in Mathematics and a BA in Religious Studies.
-- **Apr 2026:** Presented RNN forecasts of localized chaotic flows at SUMRC, Northern Arizona University.
+- **Apr 2026:** Presented RNN forecasts of localized chaotic flows at SUnMaRC, Northern Arizona University.
