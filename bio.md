@@ -18,7 +18,7 @@ for it which made my GPA very good lol). I am married to my wonderful wife, Ally
 
 ![bridals](/assets/bridals.jpeg){: width="200"}
 ![utah](/assets/utah.jpeg){: width="220"}
-![kilby](/assets/kilby.jpeg){: width="270"}
+![kilby](/assets/kilby.jpeg){: width="290"}
 
 There are very few photos in existence from recent years with just me in it.
 
