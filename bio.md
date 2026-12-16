@@ -16,9 +16,9 @@ I originally studied aerospace engineering for my first few semesters of undergr
 switch to a double major in math and religious studies (the religious studies degree was mostly just for funsies. Plus I did very well in the classes
 for it which made my GPA very good lol). I am married to my wonderful wife, Allyssa, who works in pediatric nursing.
 
-![bridals](/assets/bridals.jpeg){: width="100"}
-![utah](/assets/utah.jpeg){: width="100"}
-![kilby](/assets/kilby.jpeg){: width="100"}
+![bridals](/assets/bridals.jpeg){: width="200"}
+![utah](/assets/utah.jpeg){: width="200"}
+![kilby](/assets/kilby.jpeg){: width="200"}
 
 There are very few photos in existence from recent years with just me in it.
 
