@@ -14,6 +14,8 @@ photo: "/assets/self_portrait.jpeg"
     <h1>Joshua DeLand</h1>
     <p>
       Hey there! Welcome to my website, I appreciate you stopping by :)
+    </p>
+    <p>
       My name is Josh; I am a master's student at Arizona State getting my MA in mathematics. I research how numerical methods and machine learning can forecast chaotic, nonlinear
       systems, especially atmospheric flows. For my master's thesis, I am working with Dr. Wenbo Tang to combine Dynamic Mode
       Decomposition (DMD) with physics-informed neural networks (PINNs) to predict turbulent winds via in-situ 
