@@ -24,7 +24,7 @@ equations. This makes them a very useful numerical technique. I'm pairing **Dyna
 data. The current application is in-situ LiDAR wind data from Hong Kong International
 Airport, provided by the Hong Kong Observatory, where short-range forecasts of turbulent
 airflow matter for aviation safety.
-[pdf of work](/assets/DMD_PINN_Final.pdf)
+[(PDF)](/assets/DMD_PINN_Final.pdf)
 
 </div>
 
