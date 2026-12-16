@@ -45,7 +45,7 @@ Here you can find some of my previous work as well as what's keeping me busy.
 <div class="tiles">
   <a class="tile" href="{{ '/research/' | relative_url }}"><strong>Research →</strong><span>Here is where you can find my current and past research. From my current work on DMD and PINN's to my past work on RNN's and FNO's.</span></a>
   <a class="tile" href="{{ '/bio/' | relative_url }}"><strong>Bio →</strong><span>A bit about my personal life and interests outside of academics. </span></a>
-  <a class="tile" href="{{ '/Bookshelf/' | relative_url }}"><strong>Bookshelf →</strong><span>Books and papers I'm currently reading, both academic and not academic. </span></a>
+  <a class="tile" href="{{ '/bookshelf/' | relative_url }}"><strong>Bookshelf →</strong><span>Books and papers I'm currently reading, both academic and not academic. </span></a>
 </div>
 
 ## Recent news
