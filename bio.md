@@ -14,10 +14,14 @@ permalink: /bio/
 I am originally from Las Vegas, Nevada, and moved to Arizona when I was 9. My whole academic life has been spent at ASU.
 I originally studied aerospace engineering for my first few semesters of undergrad, until I found my passion for mathematics, leading me to 
 switch to a double major in math and religious studies (the religious studies degree was mostly just for funsies. Plus I did very well in the classes
-for it which made my GPA very good lol). I am married to my wonderful wife, Allyssa, who works in pediatric nursing.  
+for it which made my GPA very good lol). I am married to my wonderful wife, Allyssa, who works in pediatric nursing.
+![My Wife and I during our wedding photo shoot, October 2025](/assets/bridals.jpeg)
+![Us on a hike in Utah, May 2025](/assets/utah.jpeg)
+![Us at a music festival, May 2025](/assets/kilby.jpeg)
 
-A fun fact about me, I served a two-year mission for my Church on the Caribbean coast of Colombia, where I became fuent in spanish. 
-I am a proud member of the Church of Jesus Christ of Latter-Day saints.
+There are very few photos in existence from recent years with just me in it.
+
+A fun fact about me, I served a two-year mission for my Church on the Caribbean coast of Colombia, where I became fuent in spanish. I am a proud member of the Church of Jesus Christ of Latter-Day saints.
 
 ## Things I enjoy
 
