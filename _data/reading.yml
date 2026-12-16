@@ -1,0 +1,50 @@
+# ------------------------------------------------------------------
+#  READING LIST: this file is the only one you need to edit for the Reading page.
+#
+#  Each entry starts with "- title:". Fields:
+#    title:    (required)
+#    authors:  (required)
+#    year:     optional
+#    kind:     book | paper | article | other
+#    area:     academic | non-academic
+#    status:   reading | finished | up-next
+#    link:     optional URL (arXiv, DOI, publisher, Goodreads...)
+#    note:     optional sentence about why you're reading it / what you thought
+#
+#  New entries can go anywhere; the page groups them by status.
+#  Keep the two-space indentation, and put text with a colon (:) in quotes.
+#
+#  The entries below are EXAMPLES to show the format: replace them with yours.
+# ------------------------------------------------------------------
+
+- title: "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations"
+  authors: M. Raissi, P. Perdikaris, G. E. Karniadakis
+  year: 2019
+  kind: paper
+  area: academic
+  status: reading
+  link: https://doi.org/10.1016/j.jcp.2018.10.045
+  note: The original PINN paper. Background for my DMD–PINN forecasting work.
+
+- title: Dynamic mode decomposition of numerical and experimental data
+  authors: P. J. Schmid
+  year: 2010
+  kind: paper
+  area: academic
+  status: finished
+  link: https://doi.org/10.1017/S0022112010001217
+
+- title: "[A non-academic book you're reading]"
+  authors: "[Author]"
+  kind: book
+  area: non-academic
+  status: reading
+  note: "[A line about why you picked it up.]"
+
+- title: Fourier Neural Operator for Parametric Partial Differential Equations
+  authors: Z. Li, N. Kovachki, K. Azizzadenesheli, et al.
+  year: 2021
+  kind: paper
+  area: academic
+  status: finished
+  link: https://arxiv.org/abs/2010.08895

@@ -1,0 +1,50 @@
+---
+layout: default
+title: Reading
+subtitle: Books and papers I'm reading, academic and otherwise
+permalink: /reading/
+---
+{% comment %}
+  You don't need to edit this file. Add books and papers in _data/reading.yml.
+{% endcomment %}
+
+<div class="filters" role="group" aria-label="Filter reading list">
+  <button type="button" class="on" data-filter="all">All</button>
+  <button type="button" data-filter="academic">Academic</button>
+  <button type="button" data-filter="non-academic">Non-academic</button>
+</div>
+
+{% assign groups = "reading|Currently reading,up-next|Up next,finished|Recently finished" | split: "," %}
+{% for g in groups %}
+  {% assign parts = g | split: "|" %}
+  {% assign items = site.data.reading | where: "status", parts[0] %}
+  {% if items.size > 0 %}
+  <section class="reading-group">
+    <h2>{{ parts[1] }}</h2>
+    {% for item in items %}
+    <article class="entry" data-area="{{ item.area }}">
+      <h3>{% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+      <p class="who">{{ item.authors }}{% if item.year %} · {{ item.year }}{% endif %}</p>
+      <span class="tag">{{ item.kind | default: "book" }}</span>
+      <span class="tag plain">{{ item.area }}</span>
+      {% if item.note %}<p class="note">{{ item.note }}</p>{% endif %}
+    </article>
+    {% endfor %}
+  </section>
+  {% endif %}
+{% endfor %}
+
+<script>
+  document.querySelectorAll('.filters button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.dataset.filter;
+      document.querySelectorAll('.filters button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.entry').forEach(function (e) {
+        e.hidden = !(f === 'all' || e.dataset.area === f);
+      });
+      document.querySelectorAll('.reading-group').forEach(function (s) {
+        s.hidden = !s.querySelector('.entry:not([hidden])');
+      });
+    });
+  });
+</script>
