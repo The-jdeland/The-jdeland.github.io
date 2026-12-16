@@ -17,8 +17,8 @@ switch to a double major in math and religious studies (the religious studies de
 for it which made my GPA very good lol). I am married to my wonderful wife, Allyssa, who works in pediatric nursing.
 
 ![bridals](/assets/bridals.jpeg){: width="200"}
-![utah](/assets/utah.jpeg){: width="200"}
-![kilby](/assets/kilby.jpeg){: width="200"}
+![utah](/assets/utah.jpeg){: width="220"}
+![kilby](/assets/kilby.jpeg){: width="270"}
 
 There are very few photos in existence from recent years with just me in it.
 
