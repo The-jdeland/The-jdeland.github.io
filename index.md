@@ -3,7 +3,7 @@ layout: default
 title: Home
 # To add a headshot: put the image in assets/img/ and set the path below,
 # e.g.  photo: /assets/img/headshot.jpg
-photo: ""
+photo: "/assets/self_portrait.jpeg"
 ---
 
 <div class="intro">
@@ -20,7 +20,7 @@ photo: ""
       LiDAR measurements from Hong Kong International Airport.
     </p>
     <div class="button-row">
-      {% if site.email != "" %}<a class="button" href="mailto:{{ delandofjosh@gmail.com }}">Email me</a>{% endif %}
+      {% if site.email != "" %}<a class="button" href="mailto:{{ delandofjosh[at]gmail.com }}">Email me</a>{% endif %}
       {% if site.cv_file != "" %}<a class="button" href="{{ site.cv_file | relative_url }}">Download CV</a>{% endif %}
       {% if site.github != "" %}<a class="button" href="https://github.com/{{ site.github }}">GitHub</a>{% endif %}
     </div>
