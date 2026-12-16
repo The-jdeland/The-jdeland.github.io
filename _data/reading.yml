@@ -55,13 +55,21 @@
   status: up-next
   image: /assets/AOFD.jpg
 
+- title: "Jade War"
+  authors: "Fonda Lee"
+  kind: book
+  area: non-academic
+  status: up-next
+  note: "Sequel to Jade City."
+  image: /assets/JadeWar.jpg
+
 
 - title: "Jade City"
   authors: "Fonda Lee"
   kind: book
   area: non-academic
   status: reading
-  note: "A cool book about turf wars with superpowered gangsters. "
+  note: "A cool book about turf wars with superpowered gangsters cracked out on jade jewelry. "
   image: /assets/JadeCity.jpg
 
 - title: Lightbringer
