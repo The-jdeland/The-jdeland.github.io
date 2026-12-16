@@ -15,9 +15,9 @@ I am originally from Las Vegas, Nevada, and moved to Arizona when I was 9. My wh
 I originally studied aerospace engineering for my first few semesters of undergrad, until I found my passion for mathematics, leading me to 
 switch to a double major in math and religious studies (the religious studies degree was mostly just for funsies. Plus I did very well in the classes
 for it which made my GPA very good lol). I am married to my wonderful wife, Allyssa, who works in pediatric nursing.
-![bridals](/assets/bridals.jpeg){: width="340"}
-![utah](/assets/utah.jpeg){: width="340"}
-![kilby](/assets/kilby.jpeg){: width="300"}
+![bridals](/assets/bridals.jpeg){: width="100"}
+![utah](/assets/utah.jpeg){: width="100"}
+![kilby](/assets/kilby.jpeg){: width="100"}
 
 There are very few photos in existence from recent years with just me in it.
 
