@@ -24,7 +24,7 @@ equations. This makes them a very useful numerical technique. I'm pairing **Dyna
 data. The current application is in-situ LiDAR wind data from Hong Kong International
 Airport, provided by the Hong Kong Observatory, where short-range forecasts of turbulent
 airflow matter for aviation safety.
-[pdf of work](/assets/DMD_PINN/Final.pdf)
+[pdf of work](/assets/DMD_PINN_Final.pdf)
 
 </div>
 
@@ -72,7 +72,7 @@ Used SPEEDY, an intermediate-complexity atmospheric general circulation model wr
 Fortran, to run aquaplanet simulations in parallel with MPI. I benchmarked timing and efficiency
 across node configurations and showed how small temperature perturbations grow chaotically
 through the levels of the troposphere.
-[pdf of project](/assets/SPEEDY_report.pdf)
+[(PDF)](/assets/SPEEDY_Report.pdf)
 
 </div>
 
@@ -83,7 +83,7 @@ through the levels of the troposphere.
 
 Trained a feedforward network on Lorenz attractor data, first globally across the whole
 attractor and then only inside a small sphere, and found low trajectory error in both cases.
-[pdf of project](/assets/Research_Report.pdf)
+[(PDF)](/assets/Research_Report.pdf)
 
 </div>
 
