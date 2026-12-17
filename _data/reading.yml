@@ -25,13 +25,13 @@
   status: reading
   link: https://ieeexplore.ieee.org/abstract/document/11636228/authors
 
-- title: "Application of Short-Range LIDAR in Early Alerting for Low-Level Windshear and Turbulence at Hong Kong International Airport"
-  authors: K.K. Hon, P.W. Chan, W. Tang
-  year: 2014
+- title: "Missing the Butterfly and Predicting the Past: Features or Bugs of Accurate AI Weather Models?"
+  authors: P. Hassanzadeh, W. Li, Y. Qiang Sun, A. Wikner, J. Finkel, J. Weare
+  year: 2026
   kind: paper
   area: academic
   status: reading
-  link: https://onlinelibrary.wiley.com/doi/10.1155/2014/162748
+  link: https://arxiv.org/abs/2608.25835
 
 - title: "Physics-informed dynamic mode decomposition"
   authors: P. Baddoo, B. Herrmann, B. McKeon, J. Kutz, S. Brunton
@@ -46,7 +46,16 @@
   kind: book
   area: academic
   status: reading
+  note: "Reading this to due to the high amount of general fluid dynamics knowledge needed for my reserach that I do NOT have at the moment."
   image: /assets/turbulentflows.jpg
+
+- title: "Ergodic Theory"
+  author: Simon Rubinstein-Salzedo
+  kind: book
+  area: academic 
+  status: reading
+  note: "Ergodic Theory is supposedly used for dynamical systems so we'll see how this one goes. I've enjyoyed the measure theory in it."
+  image: /assets/ErgodicTheory.jpg
 
 - title: "Atmospheric and Oceanic Fluid Dynamics"
   authors: Geoffrey K. Vallis
