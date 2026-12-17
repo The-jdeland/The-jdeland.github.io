@@ -50,11 +50,11 @@
   image: /assets/turbulentflows.jpg
 
 - title: "Ergodic Theory"
-  author: Simon Rubinstein-Salzedo
+  authors: Simon Rubinstein-Salzedo
   kind: book
   area: academic 
   status: reading
-  note: "Ergodic Theory is supposedly used for dynamical systems so we'll see how this one goes. I've enjyoyed the measure theory in it."
+  note: "Ergodic theory is supposedly used for dynamical systems so we'll see how this one goes. I've enjyoyed the measure theory in it."
   image: /assets/ErgodicTheory.jpg
 
 - title: "Atmospheric and Oceanic Fluid Dynamics"
